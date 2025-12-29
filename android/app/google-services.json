@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "165814104636",
+    "project_id": "invoicey-59e63",
+    "storage_bucket": "invoicey-59e63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165814104636:android:9f054dedb9764425928939",
+        "android_client_info": {
+          "package_name": "avs.com.invoicey"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "165814104636-lp94qh50ibudjmlj7ra09h140oqdusrh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVmZHbGSYr74WBxF0agrP7Xsz8dmz7nvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "165814104636-lp94qh50ibudjmlj7ra09h140oqdusrh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
